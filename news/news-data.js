@@ -2,6 +2,20 @@ window.__LAB_NEWS__ = {
   "generated_at": "2026-11-05T15:00:00.000Z",
   "items": [
     {
+      "id": "M2611",
+      "type": "Media, Xinhua",
+      "type_zh": "Media, 新华社",
+      "title_en": "Double 11 is here: are tokens on sale too?",
+      "title_zh": "“双11”来了，Token也打折？",
+      "excerpt": "",
+      "excerpt_en": "Xinhua News Agency invited Prof. Jinyang Guo to explain AI tokens in a popular-science video: what tokens are, how they are priced, and how to use them efficiently.",
+      "excerpt_zh": "新华社邀请郭晋阳老师做 Token 科普：Token 是什么、如何定价，以及日常使用中如何更省 Token。",
+      "date": "2026-11",
+      "image": "",
+      "link": "https://h.xinhuaxmt.com/vh512/share/13366903?docid=13366903&newstype=1001",
+      "featured": true
+    },
+    {
       "id": "N2610",
       "type": "Publication, NeurIPS 2026",
       "title_en": "One paper accepted at NeurIPS 2026 🎉",

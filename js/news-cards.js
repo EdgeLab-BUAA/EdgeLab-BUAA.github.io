@@ -54,14 +54,14 @@ document.addEventListener("DOMContentLoaded", async () => {
   const isMedia = (item) =>
     (parseNewsTags(item.type_en || item.type || "")[0] || "").toLowerCase() === "media";
 
-  // A section can hide media (data-news-exclude="media") or show one kind
+  // A section can hide media (data-news-exclude="media"; items marked "featured" still show) or show one kind
   // through the filter buttons (data-news-filter="all" | "news" | "media").
   const itemsFor = (section) => {
     const exclude = (section.dataset.newsExclude || "").toLowerCase();
     const filter = (section.dataset.newsFilter || "all").toLowerCase();
     return items.filter((item) => {
       const media = isMedia(item);
-      if (exclude === "media" && media) return false;
+      if (exclude === "media" && media && !item.featured) return false;
       if (filter === "media") return media;
       if (filter === "news") return !media;
       return true;
