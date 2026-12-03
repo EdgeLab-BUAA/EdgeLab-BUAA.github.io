@@ -311,6 +311,13 @@
       zh: "即将上线 — 查看<a href=\"../../publications/publications.html\" style=\"color:#5227ff;\">全部论文列表</a>。"
     },
     "page.direction.people": { en: "People", zh: "相关人员" },
+    "page.direction.paper": { en: "Paper", zh: "论文" },
+    "page.direction.code": { en: "Code", zh: "代码" },
+    "page.direction.cohort": { en: "Since {year}", zh: "{year}级" },
+    "page.direction.allPublications": { en: "All publications", zh: "全部论文" },
+    "page.direction.allPeople": { en: "All members", zh: "全部成员" },
+    "page.direction.noPublications": { en: "Publications will be added soon.", zh: "论文即将补充。" },
+    "page.direction.noPeople": { en: "Members will be added soon.", zh: "成员即将补充。" },
     "page.direction.peoplePlaceholder": {
       en: "Coming soon — see <a href=\"../../people/people.html\" style=\"color:#5227ff;\">full members list</a>.",
       zh: "即将上线 — 查看<a href=\"../../people/people.html\" style=\"color:#5227ff;\">全部成员列表</a>。"

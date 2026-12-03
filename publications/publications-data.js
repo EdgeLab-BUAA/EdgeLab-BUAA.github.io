@@ -35,7 +35,10 @@ window.__LAB_PAPERS__ = {
       "cover_image": "imgs/cmedbench.jpg",
       "tags": "Medical, Benchmark, LLM Compression",
       "intro_md_cn": "publications/md/CMedBench_summary_cn.md",
-      "intro_md_en": "publications/md/CMedBench_summary_en.md"
+      "intro_md_en": "publications/md/CMedBench_summary_en.md",
+      "directions": [
+        "llm"
+      ]
     },
     {
       "id": "P003",
@@ -51,7 +54,11 @@ window.__LAB_PAPERS__ = {
       "book_link": "",
       "award": "Best Paper Award",
       "featured": true,
-      "cover_image": "imgs/cover-slmquant.png"
+      "cover_image": "imgs/cover-slmquant.png",
+      "directions": [
+        "llm",
+        "system"
+      ]
     },
     {
       "id": "P004",
@@ -67,7 +74,10 @@ window.__LAB_PAPERS__ = {
       "book_link": "",
       "award": "",
       "featured": true,
-      "cover_image": "imgs/llm-quant-survey.png"
+      "cover_image": "imgs/llm-quant-survey.png",
+      "directions": [
+        "llm"
+      ]
     },
     {
       "id": "P005",
@@ -83,7 +93,10 @@ window.__LAB_PAPERS__ = {
       "book_link": "",
       "award": "Outstanding Paper Award",
       "featured": true,
-      "cover_image": "imgs/cover-agentsafe.png"
+      "cover_image": "imgs/cover-agentsafe.png",
+      "directions": [
+        "embodied"
+      ]
     },
     {
       "id": "P006",
@@ -99,7 +112,10 @@ window.__LAB_PAPERS__ = {
       "book_link": "",
       "award": "",
       "featured": true,
-      "cover_image": "imgs/da-kd.png"
+      "cover_image": "imgs/da-kd.png",
+      "directions": [
+        "llm"
+      ]
     },
     {
       "id": "P007",
@@ -115,7 +131,10 @@ window.__LAB_PAPERS__ = {
       "book_link": "",
       "award": "",
       "featured": true,
-      "cover_image": "imgs/cover-ptq-limit.png"
+      "cover_image": "imgs/cover-ptq-limit.png",
+      "directions": [
+        "llm"
+      ]
     },
     {
       "id": "P008",
@@ -131,7 +150,11 @@ window.__LAB_PAPERS__ = {
       "book_link": "",
       "award": "Spotlight",
       "featured": true,
-      "cover_image": "imgs/llmcbench.jpg"
+      "cover_image": "imgs/llmcbench.jpg",
+      "directions": [
+        "llm",
+        "system"
+      ]
     },
     {
       "id": "P009",
@@ -147,7 +170,10 @@ window.__LAB_PAPERS__ = {
       "book_link": "",
       "award": "",
       "featured": true,
-      "cover_image": "imgs/bidm.jpg"
+      "cover_image": "imgs/bidm.jpg",
+      "directions": [
+        "llm"
+      ]
     },
     {
       "id": "P010",
@@ -163,7 +189,10 @@ window.__LAB_PAPERS__ = {
       "book_link": "",
       "award": "",
       "featured": true,
-      "cover_image": "imgs/cover-ddk.png"
+      "cover_image": "imgs/cover-ddk.png",
+      "directions": [
+        "llm"
+      ]
     },
     {
       "id": "P011",
@@ -179,7 +208,10 @@ window.__LAB_PAPERS__ = {
       "book_link": "",
       "award": "",
       "featured": true,
-      "cover_image": "imgs/cover-qvd.png"
+      "cover_image": "imgs/cover-qvd.png",
+      "directions": [
+        "llm"
+      ]
     },
     {
       "id": "P012",
@@ -195,7 +227,10 @@ window.__LAB_PAPERS__ = {
       "book_link": "",
       "award": "",
       "featured": true,
-      "cover_image": "imgs/cover-vrdistill.png"
+      "cover_image": "imgs/cover-vrdistill.png",
+      "directions": [
+        "embodied"
+      ]
     },
     {
       "id": "P013",
@@ -211,7 +246,10 @@ window.__LAB_PAPERS__ = {
       "book_link": "",
       "award": "",
       "featured": true,
-      "cover_image": "imgs/cover-ptsbench.png"
+      "cover_image": "imgs/cover-ptsbench.png",
+      "directions": [
+        "llm"
+      ]
     },
     {
       "id": "P014",
@@ -227,7 +265,10 @@ window.__LAB_PAPERS__ = {
       "book_link": "",
       "award": "",
       "featured": true,
-      "cover_image": "imgs/compression-large-language-models.png"
+      "cover_image": "imgs/compression-large-language-models.png",
+      "directions": [
+        "llm"
+      ]
     },
     {
       "id": "P015",
@@ -243,7 +284,10 @@ window.__LAB_PAPERS__ = {
       "book_link": "",
       "award": "",
       "featured": true,
-      "cover_image": "imgs/cover-lta-pcs.png"
+      "cover_image": "imgs/cover-lta-pcs.png",
+      "directions": [
+        "embodied"
+      ]
     },
     {
       "id": "P016",
@@ -259,7 +303,10 @@ window.__LAB_PAPERS__ = {
       "book_link": "",
       "award": "",
       "featured": true,
-      "cover_image": "imgs/ptq4sam.png"
+      "cover_image": "imgs/ptq4sam.png",
+      "directions": [
+        "llm"
+      ]
     },
     {
       "id": "P017",
@@ -275,7 +322,10 @@ window.__LAB_PAPERS__ = {
       "book_link": "",
       "award": "",
       "featured": true,
-      "cover_image": "imgs/reg-ptq.png"
+      "cover_image": "imgs/reg-ptq.png",
+      "directions": [
+        "embodied"
+      ]
     },
     {
       "id": "P018",
@@ -291,7 +341,10 @@ window.__LAB_PAPERS__ = {
       "book_link": "",
       "award": "",
       "featured": true,
-      "cover_image": "imgs/cover-fcpts.png"
+      "cover_image": "imgs/cover-fcpts.png",
+      "directions": [
+        "llm"
+      ]
     },
     {
       "id": "P019",
@@ -307,7 +360,10 @@ window.__LAB_PAPERS__ = {
       "book_link": "",
       "award": "",
       "featured": true,
-      "cover_image": "imgs/db-llm.png"
+      "cover_image": "imgs/db-llm.png",
+      "directions": [
+        "llm"
+      ]
     },
     {
       "id": "P020",
@@ -323,7 +379,10 @@ window.__LAB_PAPERS__ = {
       "book_link": "",
       "award": "",
       "featured": true,
-      "cover_image": "imgs/cover-mdp-extension.png"
+      "cover_image": "imgs/cover-mdp-extension.png",
+      "directions": [
+        "llm"
+      ]
     },
     {
       "id": "P021",
@@ -355,7 +414,10 @@ window.__LAB_PAPERS__ = {
       "book_link": "",
       "award": "",
       "featured": true,
-      "cover_image": "imgs/outlier-suppression-plus.jpg"
+      "cover_image": "imgs/outlier-suppression-plus.jpg",
+      "directions": [
+        "llm"
+      ]
     },
     {
       "id": "P023",
@@ -371,7 +433,10 @@ window.__LAB_PAPERS__ = {
       "book_link": "",
       "award": "",
       "featured": true,
-      "cover_image": "imgs/cover-contrastive-kd.png"
+      "cover_image": "imgs/cover-contrastive-kd.png",
+      "directions": [
+        "llm"
+      ]
     },
     {
       "id": "P024",
@@ -598,7 +663,10 @@ window.__LAB_PAPERS__ = {
       "featured": true,
       "cover_image": "imgs/harmonica.jpg",
       "intro_md_cn": "publications/md/harmonica-harmonizing-training-and-inference-for-better-feature-caching-in-diffusion-transformer-acceleration_cn.md",
-      "intro_md_en": "publications/md/harmonica-harmonizing-training-and-inference-for-better-feature-caching-in-diffusion-transformer-acceleration_en.md"
+      "intro_md_en": "publications/md/harmonica-harmonizing-training-and-inference-for-better-feature-caching-in-diffusion-transformer-acceleration_en.md",
+      "directions": [
+        "llm"
+      ]
     },
     {
       "id": "P038",
@@ -617,7 +685,10 @@ window.__LAB_PAPERS__ = {
       "featured": true,
       "cover_image": "imgs/temporal-feature-matters.jpg",
       "intro_md_cn": "publications/md/temporal-feature-matters-a-framework-for-diffusion-model-quantization_cn.md",
-      "intro_md_en": "publications/md/temporal-feature-matters-a-framework-for-diffusion-model-quantization_en.md"
+      "intro_md_en": "publications/md/temporal-feature-matters-a-framework-for-diffusion-model-quantization_en.md",
+      "directions": [
+        "llm"
+      ]
     },
     {
       "id": "P039",
@@ -636,7 +707,10 @@ window.__LAB_PAPERS__ = {
       "featured": true,
       "cover_image": "imgs/ir-qlora.jpg",
       "intro_md_cn": "publications/md/accurate-lora-finetuning-quantization-of-llms-via-information-retention_cn.md",
-      "intro_md_en": "publications/md/accurate-lora-finetuning-quantization-of-llms-via-information-retention_en.md"
+      "intro_md_en": "publications/md/accurate-lora-finetuning-quantization-of-llms-via-information-retention_en.md",
+      "directions": [
+        "llm"
+      ]
     },
     {
       "id": "P040",
@@ -655,7 +729,10 @@ window.__LAB_PAPERS__ = {
       "featured": true,
       "cover_image": "imgs/billm.jpg",
       "intro_md_cn": "publications/md/billm-pushing-the-limit-of-post-training-quantization-for-llms_cn.md",
-      "intro_md_en": "publications/md/billm-pushing-the-limit-of-post-training-quantization-for-llms_en.md"
+      "intro_md_en": "publications/md/billm-pushing-the-limit-of-post-training-quantization-for-llms_en.md",
+      "directions": [
+        "llm"
+      ]
     },
     {
       "id": "P041",
@@ -674,7 +751,10 @@ window.__LAB_PAPERS__ = {
       "featured": true,
       "cover_image": "imgs/tfmq-dm.jpg",
       "intro_md_cn": "publications/md/tfmq-dm-temporal-feature-maintenance-quantization-for-diffusion-models_cn.md",
-      "intro_md_en": "publications/md/tfmq-dm-temporal-feature-maintenance-quantization-for-diffusion-models_en.md"
+      "intro_md_en": "publications/md/tfmq-dm-temporal-feature-maintenance-quantization-for-diffusion-models_en.md",
+      "directions": [
+        "llm"
+      ]
     },
     {
       "id": "P042",
@@ -708,7 +788,10 @@ window.__LAB_PAPERS__ = {
       "award": "Spotlight",
       "tags": "ICML 2026, Omnimodal LLM, Token Compression",
       "featured": true,
-      "cover_image": "imgs/cover-omnifit.png"
+      "cover_image": "imgs/cover-omnifit.png",
+      "directions": [
+        "llm"
+      ]
     },
     {
       "id": "P044",
@@ -725,7 +808,10 @@ window.__LAB_PAPERS__ = {
       "award": "",
       "tags": "CVPR 2026, MoE, Multimodal LLM, Acceleration",
       "featured": true,
-      "cover_image": "imgs/modes.jpg"
+      "cover_image": "imgs/modes.jpg",
+      "directions": [
+        "llm"
+      ]
     },
     {
       "id": "P045",
@@ -742,7 +828,10 @@ window.__LAB_PAPERS__ = {
       "award": "",
       "tags": "ACL 2026, LLM Training, FP4",
       "featured": true,
-      "cover_image": "imgs/cover-half-s.png"
+      "cover_image": "imgs/cover-half-s.png",
+      "directions": [
+        "system"
+      ]
     },
     {
       "id": "P046",
@@ -759,7 +848,10 @@ window.__LAB_PAPERS__ = {
       "award": "",
       "tags": "AAAI 2026, LLM, Quantization",
       "featured": true,
-      "cover_image": "imgs/foem.jpg"
+      "cover_image": "imgs/foem.jpg",
+      "directions": [
+        "llm"
+      ]
     },
     {
       "id": "P047",
@@ -776,7 +868,10 @@ window.__LAB_PAPERS__ = {
       "award": "",
       "tags": "AAAI 2026, VLM, Compression, Benchmark",
       "featured": true,
-      "cover_image": "imgs/llmc-plus.jpg"
+      "cover_image": "imgs/llmc-plus.jpg",
+      "directions": [
+        "llm"
+      ]
     },
     {
       "id": "P048",
@@ -793,7 +888,10 @@ window.__LAB_PAPERS__ = {
       "award": "",
       "tags": "ICCV 2025, CAD Generation",
       "featured": true,
-      "cover_image": "imgs/cover-cmt.png"
+      "cover_image": "imgs/cover-cmt.png",
+      "directions": [
+        "llm"
+      ]
     },
     {
       "id": "P049",
@@ -810,7 +908,10 @@ window.__LAB_PAPERS__ = {
       "award": "",
       "tags": "ICLR 2025, Diffusion, Binarization",
       "featured": true,
-      "cover_image": "imgs/binarydm.jpg"
+      "cover_image": "imgs/binarydm.jpg",
+      "directions": [
+        "llm"
+      ]
     },
     {
       "id": "P050",
@@ -827,7 +928,11 @@ window.__LAB_PAPERS__ = {
       "award": "",
       "tags": "ACL 2025, LLM Reasoning",
       "featured": true,
-      "cover_image": "imgs/dynamic-parallel.png"
+      "cover_image": "imgs/dynamic-parallel.png",
+      "directions": [
+        "llm",
+        "system"
+      ]
     },
     {
       "id": "P051",
@@ -844,7 +949,11 @@ window.__LAB_PAPERS__ = {
       "award": "",
       "tags": "Survey, LLM, Quantization",
       "featured": true,
-      "cover_image": "imgs/low-bit-llm-survey.jpg"
+      "cover_image": "imgs/low-bit-llm-survey.jpg",
+      "directions": [
+        "llm",
+        "system"
+      ]
     },
     {
       "id": "P052",
@@ -861,7 +970,10 @@ window.__LAB_PAPERS__ = {
       "award": "",
       "tags": "ICCV 2025 Workshop, Attention, Low-bit Kernels",
       "featured": true,
-      "cover_image": "imgs/cover-lowbit-flashattention.png"
+      "cover_image": "imgs/cover-lowbit-flashattention.png",
+      "directions": [
+        "system"
+      ]
     }
   ]
 };

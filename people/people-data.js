@@ -84,7 +84,8 @@ window.__LAB_PEOPLE__ = {
       "exp_en": "Intern at Huawei",
       "exp_zh": "华为实习",
       "cosup_en": "",
-      "cosup_zh": ""
+      "cosup_zh": "",
+      "direction": "llm"
     },
     {
       "id": "M014",
@@ -109,7 +110,8 @@ window.__LAB_PEOPLE__ = {
       "exp_en": "",
       "exp_zh": "",
       "cosup_en": "",
-      "cosup_zh": ""
+      "cosup_zh": "",
+      "direction": "system"
     },
     {
       "id": "M015",
@@ -134,7 +136,8 @@ window.__LAB_PEOPLE__ = {
       "exp_en": "Intern at BAAI",
       "exp_zh": "北京智源人工智能研究院实习",
       "cosup_en": "",
-      "cosup_zh": ""
+      "cosup_zh": "",
+      "direction": "system"
     },
     {
       "id": "M011",
@@ -159,7 +162,8 @@ window.__LAB_PEOPLE__ = {
       "exp_en": "Intern at GigaAI",
       "exp_zh": "极佳科技实习",
       "cosup_en": "Co-supervised with Prof. Xianglong Liu",
-      "cosup_zh": "与刘祥龙教授联合指导"
+      "cosup_zh": "与刘祥龙教授联合指导",
+      "direction": "embodied"
     },
     {
       "id": "M020",
@@ -184,7 +188,8 @@ window.__LAB_PEOPLE__ = {
       "exp_en": "",
       "exp_zh": "",
       "cosup_en": "Co-supervised with Prof. Ying Li",
-      "cosup_zh": "与李莹教授联合指导"
+      "cosup_zh": "与李莹教授联合指导",
+      "direction": "system"
     },
     {
       "id": "M009",
@@ -209,7 +214,8 @@ window.__LAB_PEOPLE__ = {
       "exp_en": "Intern at PrimalVerse",
       "exp_zh": "元昊动力实习",
       "cosup_en": "",
-      "cosup_zh": ""
+      "cosup_zh": "",
+      "direction": "embodied"
     },
     {
       "id": "M013",
@@ -234,7 +240,8 @@ window.__LAB_PEOPLE__ = {
       "exp_en": "Intern at Shanghai AI Lab",
       "exp_zh": "上海人工智能实验室实习",
       "cosup_en": "",
-      "cosup_zh": ""
+      "cosup_zh": "",
+      "direction": "system"
     },
     {
       "id": "M016",
@@ -259,7 +266,8 @@ window.__LAB_PEOPLE__ = {
       "exp_en": "Intern at GuanyuTech",
       "exp_zh": "观宇芯算实习",
       "cosup_en": "",
-      "cosup_zh": ""
+      "cosup_zh": "",
+      "direction": "system"
     },
     {
       "id": "M003",
@@ -284,7 +292,8 @@ window.__LAB_PEOPLE__ = {
       "exp_en": "Intern at ByteDance Seed",
       "exp_zh": "字节跳动 Seed 实习",
       "cosup_en": "Co-supervised with Prof. Xianglong Liu",
-      "cosup_zh": "与刘祥龙教授联合指导"
+      "cosup_zh": "与刘祥龙教授联合指导",
+      "direction": "llm"
     },
     {
       "id": "M008",
@@ -309,7 +318,8 @@ window.__LAB_PEOPLE__ = {
       "exp_en": "Intern at GigaAI",
       "exp_zh": "极佳科技实习",
       "cosup_en": "Co-supervised with Prof. Xianglong Liu",
-      "cosup_zh": "与刘祥龙教授联合指导"
+      "cosup_zh": "与刘祥龙教授联合指导",
+      "direction": "embodied"
     },
     {
       "id": "M002",
@@ -334,7 +344,8 @@ window.__LAB_PEOPLE__ = {
       "exp_en": "Interned at Tencent and ByteDance",
       "exp_zh": "曾在腾讯、字节跳动实习",
       "cosup_en": "Co-supervised with Prof. Xianglong Liu",
-      "cosup_zh": "与刘祥龙教授联合指导"
+      "cosup_zh": "与刘祥龙教授联合指导",
+      "direction": "llm"
     },
     {
       "id": "M004",
@@ -359,7 +370,8 @@ window.__LAB_PEOPLE__ = {
       "exp_en": "Visiting student at Nanyang Technological University",
       "exp_zh": "南洋理工大学访问学生",
       "cosup_en": "Co-supervised with Prof. Xianglong Liu",
-      "cosup_zh": "与刘祥龙教授联合指导"
+      "cosup_zh": "与刘祥龙教授联合指导",
+      "direction": "llm"
     },
     {
       "id": "M017",
@@ -384,7 +396,8 @@ window.__LAB_PEOPLE__ = {
       "exp_en": "Intern at Stonehill Technology",
       "exp_zh": "岩山科技实习",
       "cosup_en": "",
-      "cosup_zh": ""
+      "cosup_zh": "",
+      "direction": "system"
     },
     {
       "id": "M010",
@@ -393,8 +406,8 @@ window.__LAB_PEOPLE__ = {
       "role_en": "Master's Student",
       "role_zh": "硕士研究生",
       "team": "team2",
-      "research_en": "Vision model compression, efficient segmentation",
-      "research_zh": "视觉模型压缩，高效分割",
+      "research_en": "Efficient Embodied AI",
+      "research_zh": "高效具身智能",
       "photo": "imgs/xiaoning liu.jpg",
       "email": "",
       "github": "",
@@ -409,7 +422,8 @@ window.__LAB_PEOPLE__ = {
       "exp_en": "Intern at GigaAI",
       "exp_zh": "极佳科技实习",
       "cosup_en": "",
-      "cosup_zh": ""
+      "cosup_zh": "",
+      "direction": "embodied"
     },
     {
       "id": "M007",
@@ -418,8 +432,8 @@ window.__LAB_PEOPLE__ = {
       "role_en": "Master's Student",
       "role_zh": "硕士研究生",
       "team": "team1",
-      "research_en": "Model compression, efficient training",
-      "research_zh": "模型压缩，高效训练",
+      "research_en": "Efficient LLM",
+      "research_zh": "高效大语言模型",
       "photo": "imgs/Chen Yuanming.jpg",
       "email": "charming@buaa.edu.cn",
       "github": "https://github.com/CYMCharming",
@@ -434,7 +448,8 @@ window.__LAB_PEOPLE__ = {
       "exp_en": "",
       "exp_zh": "",
       "cosup_en": "",
-      "cosup_zh": ""
+      "cosup_zh": "",
+      "direction": "llm"
     },
     {
       "id": "M012",
@@ -443,8 +458,8 @@ window.__LAB_PEOPLE__ = {
       "role_en": "Master's Student",
       "role_zh": "硕士研究生",
       "team": "team2",
-      "research_en": "Efficient transformers, attention optimization",
-      "research_zh": "高效 Transformer，注意力机制优化",
+      "research_en": "Efficient Diffusion Model",
+      "research_zh": "高效扩散模型",
       "photo": "",
       "email": "",
       "github": "",
@@ -459,7 +474,8 @@ window.__LAB_PEOPLE__ = {
       "exp_en": "Intern at Xiaohongshu",
       "exp_zh": "小红书实习",
       "cosup_en": "",
-      "cosup_zh": ""
+      "cosup_zh": "",
+      "direction": "embodied"
     },
     {
       "id": "M005",
@@ -484,7 +500,8 @@ window.__LAB_PEOPLE__ = {
       "exp_en": "Intern at ByteDance Seed",
       "exp_zh": "字节跳动 Seed 实习",
       "cosup_en": "",
-      "cosup_zh": ""
+      "cosup_zh": "",
+      "direction": "llm"
     },
     {
       "id": "M006",
@@ -509,7 +526,8 @@ window.__LAB_PEOPLE__ = {
       "exp_en": "Intern at Alibaba Qwen team",
       "exp_zh": "阿里巴巴通义千问团队实习",
       "cosup_en": "Co-supervised with Prof. Xianglong Liu",
-      "cosup_zh": "与刘祥龙教授联合指导"
+      "cosup_zh": "与刘祥龙教授联合指导",
+      "direction": "llm"
     },
     {
       "id": "MA06",

@@ -39,7 +39,7 @@
     </header>
 
     <main class="publication-shell">
-        <div class="publication-panel" style="max-width:1100px;">
+        <div class="publication-panel direction-panel" style="max-width:1100px;" data-direction="embodied">
 
             <section style="margin-bottom: 56px;">
                 <h2 style="font-family:'Raleway',sans-serif;font-size:22px;font-weight:800;margin:0 0 18px;" data-i18n="page.direction.overview">Overview</h2>
@@ -49,17 +49,13 @@
             </section>
 
             <section style="margin-bottom: 56px;">
-                <h2 style="font-family:'Raleway',sans-serif;font-size:22px;font-weight:800;margin:0 0 18px;" data-i18n="page.direction.publications">Related Publications</h2>
-                <p style="font-family:'Raleway',sans-serif;font-size:15px;color:#9a9a9a;" data-i18n="page.direction.publicationsPlaceholder" data-i18n-html>
-                    Coming soon — see <a href="../../publications/publications.html" style="color:#5227ff;">full publication list</a>.
-                </p>
+                <h2 class="direction-heading"><span data-i18n="page.direction.publications">Related Publications</span> <span class="direction-count" data-direction-count="papers"></span></h2>
+                <div data-direction-publications></div>
             </section>
 
             <section>
-                <h2 style="font-family:'Raleway',sans-serif;font-size:22px;font-weight:800;margin:0 0 18px;" data-i18n="page.direction.people">People</h2>
-                <p style="font-family:'Raleway',sans-serif;font-size:15px;color:#9a9a9a;" data-i18n="page.direction.peoplePlaceholder" data-i18n-html>
-                    Coming soon — see <a href="../../people/people.html" style="color:#5227ff;">full members list</a>.
-                </p>
+                <h2 class="direction-heading"><span data-i18n="page.direction.people">People</span> <span class="direction-count" data-direction-count="people"></span></h2>
+                <div data-direction-people></div>
             </section>
 
         </div>
@@ -69,5 +65,8 @@
     <script src="../../js/i18n.js"></script>
     <script src="../../js/card-nav.js"></script>
     <script src="../../js/page-transition.js"></script>
+    <script src="../../publications/publications-data.js"></script>
+    <script src="../../people/people-data.js"></script>
+    <script src="../../js/direction-page.js"></script>
 </body>
 </html>
