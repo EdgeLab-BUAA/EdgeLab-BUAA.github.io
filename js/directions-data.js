@@ -6,10 +6,10 @@ window.__LAB_DIRECTIONS__ = {
   "directions": [
     {
       "id": "efficient-computing",
-      "title_en": "Efficient LLM/VLM",
-      "title_zh": "高效大语言/视觉语言模型",
-      "intro_en": "Quantization, sparsity, distillation, and token compression for large language, vision-language, and generative models, cutting compute and memory cost with little loss in capability.",
-      "intro_zh": "面向大语言模型、视觉语言模型与生成模型的量化、稀疏、蒸馏与 Token 压缩方法，在几乎不损失能力的前提下降低计算与存储开销。",
+      "title_en": "Efficient LLM & Diffusion",
+      "title_zh": "高效大语言与扩散模型",
+      "intro_en": "Quantization, sparsity, distillation, and token compression for large language, vision-language, and diffusion models, cutting compute and memory cost with little loss in capability.",
+      "intro_zh": "面向大语言模型、视觉语言模型与扩散模型的量化、稀疏、蒸馏与 Token 压缩方法，在几乎不损失能力的前提下降低计算与存储开销。",
       "href": "./mainpage/directions/efficient-computing.html"
     },
     {
@@ -22,10 +22,10 @@ window.__LAB_DIRECTIONS__ = {
     },
     {
       "id": "ai4science",
-      "title_en": "Efficient AI System",
-      "title_zh": "高效 AI 系统",
-      "intro_en": "Systems and hardware support for efficient AI: low-bit kernels and training, KV cache and memory systems, and deployment on domestic accelerators such as Ascend NPUs.",
-      "intro_zh": "为高效 AI 提供系统与硬件支撑：低比特算子与低比特训练、KV Cache 与记忆系统，以及在昇腾等国产加速器上的部署。",
+      "title_en": "Efficient Memory & System",
+      "title_zh": "高效记忆与系统",
+      "intro_en": "KV cache reuse and efficient memory, low-bit training and kernels, and deployment on domestic accelerators such as Ascend NPUs.",
+      "intro_zh": "KV Cache 复用与高效记忆、低比特训练与算子，以及在昇腾等国产加速器上的部署。",
       "href": "./mainpage/directions/ai4science.html"
     }
   ]

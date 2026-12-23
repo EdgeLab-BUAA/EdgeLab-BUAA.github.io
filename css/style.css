@@ -487,6 +487,7 @@ body {
 }
 .research-direction-card {
     --glow-color-rgb: 132, 0, 255;
+    container-type: inline-size;
     background: rgba(255, 255, 255, 0.86);
     border: 1px solid rgba(17, 24, 39, 0.08);
     border-radius: 20px;
@@ -532,6 +533,7 @@ body {
     color: #111827;
     font-family: 'Raleway', sans-serif;
     font-size: 30px;
+    font-size: clamp(18px, 7.5cqi, 30px); /* scale with the card so titles stay on one line */
     font-weight: 800;
     letter-spacing: 0;
     line-height: 1.1;
@@ -3236,6 +3238,7 @@ height: 40px;
 }
 .research-direction-card h3 {
     font-size: 26px;
+    font-size: clamp(18px, 7.5cqi, 26px);
 }
 .highlighted-projects-section {
     padding: 0 20px;

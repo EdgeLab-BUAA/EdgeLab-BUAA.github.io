@@ -323,11 +323,11 @@
       zh: "即将上线 — 查看<a href=\"../../people/people.html\" style=\"color:#5227ff;\">全部成员列表</a>。"
     },
 
-    "page.direction.efficient-computing.pageTitle": { en: "Efficient LLM/VLM | Laboratory Homepage", zh: "高效大语言/视觉语言模型 | 实验室主页" },
-    "page.direction.efficient-computing.heroTitle": { en: "Efficient LLM/VLM", zh: "高效大语言/视觉语言模型" },
+    "page.direction.efficient-computing.pageTitle": { en: "Efficient LLM & Diffusion | Laboratory Homepage", zh: "高效大语言与扩散模型 | 实验室主页" },
+    "page.direction.efficient-computing.heroTitle": { en: "Efficient LLM & Diffusion", zh: "高效大语言与扩散模型" },
     "page.direction.efficient-computing.intro": {
-      en: "Quantization, sparsity, distillation, and token compression for large language, vision-language, and generative models, cutting compute and memory cost with little loss in capability.",
-      zh: "面向大语言模型、视觉语言模型与生成模型的量化、稀疏、蒸馏与 Token 压缩方法，在几乎不损失能力的前提下降低计算与存储开销。"
+      en: "Quantization, sparsity, distillation, and token compression for large language, vision-language, and diffusion models, cutting compute and memory cost with little loss in capability.",
+      zh: "面向大语言模型、视觉语言模型与扩散模型的量化、稀疏、蒸馏与 Token 压缩方法，在几乎不损失能力的前提下降低计算与存储开销。"
     },
 
     "page.direction.neuromorphic-ai.pageTitle": { en: "Efficient Embodied AI | Laboratory Homepage", zh: "高效具身智能 | 实验室主页" },
@@ -337,11 +337,11 @@
       zh: "面向机器人与智能体的轻量化感知、规划与动作模型，包括需要在受限硬件上实时运行的视觉-语言-动作模型与世界动作模型。"
     },
 
-    "page.direction.ai4science.pageTitle": { en: "Efficient AI System | Laboratory Homepage", zh: "高效 AI 系统 | 实验室主页" },
-    "page.direction.ai4science.heroTitle": { en: "Efficient AI System", zh: "高效 AI 系统" },
+    "page.direction.ai4science.pageTitle": { en: "Efficient Memory & System | Laboratory Homepage", zh: "高效记忆与系统 | 实验室主页" },
+    "page.direction.ai4science.heroTitle": { en: "Efficient Memory & System", zh: "高效记忆与系统" },
     "page.direction.ai4science.intro": {
-      en: "Systems and hardware support for efficient AI: low-bit kernels and training, KV cache and memory systems, and deployment on domestic accelerators such as Ascend NPUs.",
-      zh: "为高效 AI 提供系统与硬件支撑：低比特算子与低比特训练、KV Cache 与记忆系统，以及在昇腾等国产加速器上的部署。"
+      en: "KV cache reuse and efficient memory, low-bit training and kernels, and deployment on domestic accelerators such as Ascend NPUs.",
+      zh: "KV Cache 复用与高效记忆、低比特训练与算子，以及在昇腾等国产加速器上的部署。"
     }
   };
 
