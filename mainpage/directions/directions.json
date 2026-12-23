@@ -20,8 +20,8 @@
       "id": "ai4science",
       "title_en": "Efficient Memory & System",
       "title_zh": "高效记忆与系统",
-      "intro_en": "KV cache reuse and efficient memory, low-bit training and kernels, and deployment on domestic accelerators such as Ascend NPUs.",
-      "intro_zh": "KV Cache 复用与高效记忆、低比特训练与算子，以及在昇腾等国产加速器上的部署。",
+      "intro_en": "KV cache reuse and efficient memory that cut the compute and storage cost of model inference, so large models can run efficiently on edge devices.",
+      "intro_zh": "KV Cache 复用与高效记忆，降低大模型推理的计算与存储开销，让大模型在端侧高效运行。",
       "href": "./mainpage/directions/ai4science.html"
     }
   ]
