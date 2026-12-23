@@ -2,6 +2,30 @@ window.__LAB_NEWS__ = {
   "generated_at": "2026-11-05T15:00:00.000Z",
   "items": [
     {
+      "id": "N2612A",
+      "type": "Publication, ICLR 2027",
+      "title_en": "Two papers accepted at ICLR 2027 🎉",
+      "title_zh": "2 篇论文被 ICLR 2027 接收",
+      "excerpt": "",
+      "excerpt_en": "",
+      "excerpt_zh": "",
+      "date": "2026-12",
+      "image": "",
+      "link": "./publications/publications.html"
+    },
+    {
+      "id": "N2612B",
+      "type": "Publication, AAAI 2027",
+      "title_en": "One paper accepted at AAAI 2027 🎉",
+      "title_zh": "1 篇论文被 AAAI 2027 接收",
+      "excerpt": "",
+      "excerpt_en": "",
+      "excerpt_zh": "",
+      "date": "2026-12",
+      "image": "",
+      "link": "./publications/publications.html"
+    },
+    {
       "id": "M2611",
       "type": "Media, Xinhua",
       "type_zh": "Media, 新华社",
