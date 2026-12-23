@@ -212,8 +212,8 @@
       zh: "2. 提出你的改进思路"
     },
     "page.opening.step2Body": {
-      en: "In the same PPT, analyze the paper's limitations and propose your own ideas for improvement or future extension.",
-      zh: "在同一份 PPT 中，分析该论文的不足之处，并提出你自己的改进思路或后续拓展方向。"
+      en: "In the same PPT, analyze the paper's limitations, propose your own ideas for improvement, and include experimental results of your improved method.",
+      zh: "在同一份 PPT 中，分析该论文的不足之处，提出你自己的改进思路，并附上改进后的实验结果。"
     },
     "page.opening.applicationEyebrow": { en: "Application Information", zh: "申请方式" },
     "page.opening.applicationTitle": {
